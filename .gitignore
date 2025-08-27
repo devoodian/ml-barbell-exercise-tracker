@@ -1,0 +1,21 @@
+# Python-specific files and virtual environments
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE-specific files
+.idea/
+.vscode/
+.spyproject/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system-specific files
+.DS_Store
+
+# Other logs and temporary files
+*.log
+build/
+dist/
